@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>EZMNY Records — Publishing Snapshot · Vox Nova</title>
+<meta name="description" content="A private December 2026 publishing snapshot for EZMNY Records, prepared by Vox Nova Publishing.">
+<link rel="icon" href="../assets/vn_mark.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:oklch(0.17 0.008 25);
+  --sub:oklch(0.43 0.012 25);
+  --faint:oklch(0.60 0.010 25);
+  --paper:#fff;
+  --cream:oklch(0.985 0.002 25);
+  --cream2:oklch(0.958 0.006 25);
+  --line:oklch(0.89 0.008 25);
+  --acc:oklch(0.56 0.22 28);
+  --acc-dk:oklch(0.48 0.19 28);
+  --red:#b3382e;
+  --red-soft:#f8ecea;
+  --amber:#8f5b00;
+  --amber-soft:#faf1dd;
+  --green:#22694a;
+  --green-soft:#e7f2ec;
+  --blue:#2d4f8f;
+  --blue-soft:#e9eef7;
+  --grey:#6b7280;
+  --grey-soft:#f1f2f4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 "Manrope",system-ui,-apple-system,Segoe UI,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none;font-weight:600}
+a:hover{color:var(--acc-dk);text-decoration:underline}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.hdr{position:sticky;top:0;z-index:30;background:#000;color:#fff;border-bottom:1px solid #000}
+.hdr .top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 28px}
+.wm{font:500 25px/1 "Cormorant Garamond",Georgia,serif;letter-spacing:.06em;color:#fff}
+.wm-sub{font:700 9px/1 "Manrope",sans-serif;letter-spacing:.26em;text-transform:uppercase;color:#c9c9c9;margin-top:5px}
+.hdr-r{text-align:right;font:700 9.5px/1.7 "Manrope",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#c9c9c9}
+.badge{display:inline-block;border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:3px;padding:5px 9px;font:700 9px/1 "Manrope",sans-serif;letter-spacing:.16em;text-transform:uppercase;margin-top:4px;background:transparent}
+.hdr-right{display:flex;align-items:center;gap:20px}
+.hdr-logo{height:80px;width:auto;display:block;flex:none;object-fit:contain}
+.btn-f{display:inline-block;background:#000;color:#fff;border:1px solid rgba(255,255,255,.55);border-radius:4px;padding:9px 13px;font:700 9.5px/1 "Manrope",sans-serif;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.btn-f:hover{background:#fff;color:#000;text-decoration:none}
+.priv{background:var(--cream2);border-bottom:1px solid var(--line);font-size:12.5px;color:var(--sub);padding:10px 0}
+.jump{border-bottom:1px solid var(--line);background:#fff}
+.jump .wrap{display:flex;gap:4px 18px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.jump a{font:700 10px/1.6 "Manrope",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.jump a:hover{color:var(--acc);text-decoration:none}
+.intro{background:#fff;padding:36px 0 8px}
+.eyebrow{font:700 10px/1 "Manrope",sans-serif;letter-spacing:.23em;text-transform:uppercase;color:var(--acc);margin:0 0 10px}
+.ttl{font:500 clamp(34px,4.2vw,50px)/1.05 "Cormorant Garamond",Georgia,serif;letter-spacing:-.02em;margin:0 0 8px}
+.prepared{font:500 15px/1.5 "Manrope",sans-serif;color:var(--sub);margin:0 0 18px}
+.ip{font:500 15.5px/1.65 "Manrope",sans-serif;color:var(--ink);max-width:800px;margin:0}
+.ip + .ip{margin-top:12px}
+.sec{padding:36px 0 28px;border-top:1px solid var(--line);scroll-margin-top:96px}
+.sec h2{font:500 clamp(26px,3vw,36px)/1.12 "Cormorant Garamond",Georgia,serif;letter-spacing:-.02em;margin:0}
+.rule{width:52px;height:2px;background:var(--acc);margin:14px 0 18px}
+.sub{color:var(--sub);font-size:14.5px;max-width:820px;margin:0}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:22px}
+.kpi{padding:20px 18px;border-left:1px solid var(--line)}
+.kpi:first-child{border-left:0}
+.kpi .l{font:700 9px/1.4 "Manrope",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);min-height:26px}
+.kpi .v{font:500 42px/1 "Cormorant Garamond",Georgia,serif;letter-spacing:-.025em;margin:8px 0 6px;font-variant-numeric:tabular-nums}
+.kpi .d{font-size:12.5px;color:var(--sub);line-height:1.45}
+.chart{margin-top:18px}
+.bar{display:flex;height:16px;border-radius:3px;overflow:hidden;background:var(--grey-soft)}
+.bar i{display:block;height:100%}
+.bar .a{background:var(--amber);width:50%}
+.bar .b{background:var(--blue);width:25%}
+.bar .c{background:var(--red);width:25%}
+.legend{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:10px;font-size:12.5px;color:var(--sub)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:9px;height:9px;border-radius:2px;display:inline-block}
+.legend .a i{background:var(--amber)}
+.legend .b i{background:var(--blue)}
+.legend .c i{background:var(--red)}
+.caveat{margin-top:22px;background:var(--amber-soft);border:1px solid #ecdcb4;border-left:3px solid var(--amber);border-radius:5px;padding:18px 20px;max-width:880px}
+.caveat .l{font:700 9px/1.4 "Manrope",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--amber);margin-bottom:8px}
+.caveat p{margin:0 0 10px;font-size:14.5px;color:var(--ink)}
+.caveat p:last-child{margin-bottom:0}
+.artist{border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:5px;padding:18px 20px 8px;background:#fff;margin:0 0 16px}
+.artist h3{font:600 28px/1.15 "Cormorant Garamond",Georgia,serif;margin:0 0 4px;letter-spacing:-.02em}
+.artist .who{font:700 9px/1.4 "Manrope",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--sub);margin:0 0 10px}
+.artist .blurb{margin:0 0 14px;color:var(--sub);font-size:14.5px;max-width:760px}
+.context{border-top-color:var(--green)}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:5px;margin-bottom:12px}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font:700 9px/1.3 "Manrope",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--sub);padding:10px 12px;border-bottom:1px solid var(--line);background:var(--cream);vertical-align:bottom}
+td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top;font-size:13.5px}
+tr:last-child td{border-bottom:0}
+.song{font-weight:700;color:var(--ink);font-size:14.5px}
+.sm{font-size:12px;color:var(--sub);margin-top:3px;line-height:1.45}
+.share{font:600 18px/1 "Cormorant Garamond",Georgia,serif;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.share.open{color:var(--amber)}
+.share.full{color:var(--green)}
+.share.none{color:var(--faint);font-family:"Manrope",sans-serif;font-size:14px;font-weight:700}
+.pill{display:inline-block;font:700 9px/1.4 "Manrope",sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:3px;white-space:nowrap}
+.pill.red{color:var(--red);background:var(--red-soft)}
+.pill.amber{color:var(--amber);background:var(--amber-soft)}
+.pill.green{color:var(--green);background:var(--green-soft)}
+.pill.grey{color:var(--grey);background:var(--grey-soft)}
+.pill.blue{color:var(--blue);background:var(--blue-soft)}
+.note{color:var(--sub);font-size:13px;line-height:1.5;min-width:220px}
+.cta{background:#000;color:#fff;border-radius:5px;padding:28px 28px 26px;max-width:880px}
+.cta h2{color:#fff}
+.cta .rule{background:#fff}
+.cta p{color:#e6e6e6;font-size:15px;max-width:640px;margin:0 0 8px}
+.cta .when{font:700 10px/1.5 "Manrope",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#c9c9c9;margin:14px 0}
+.btn{display:inline-block;background:#fff;color:#000;border-radius:4px;padding:14px 18px;font:700 10px/1 "Manrope",sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.btn:hover{background:var(--cream2);color:#000;text-decoration:none}
+.ftr{background:#000;color:#c9c9c9;padding:30px 0;margin-top:10px;font-size:13px}
+.ftr a{color:#fff}
+.fgrid{display:grid;grid-template-columns:1.3fr 1fr auto;gap:20px;align-items:center}
+.ftr .l{font:700 9px/1.4 "Manrope",sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.ftr .big{font:500 22px/1.2 "Cormorant Garamond",Georgia,serif;color:#fff}
+.ftr img{height:56px;border-radius:3px;display:block}
+@media(max-width:900px){
+  .kpis{grid-template-columns:1fr}
+  .kpi{border-left:0;border-top:1px solid var(--line);padding:16px 4px}
+  .kpi:first-child{border-top:0}
+  .kpi .l{min-height:0}
+  .fgrid{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .hdr .top{padding:6px 16px;flex-wrap:nowrap;gap:10px}
+  .hdr .top>div:first-child{flex:1;min-width:0}
+  .wm{font-size:20px}
+  .wm-sub{display:none}
+  .hdr-r{display:none}
+  .hdr-right{gap:10px}
+  .hdr-logo{height:44px}
+  .btn-f{padding:8px 9px;font-size:8.5px}
+  .intro{padding:26px 0 4px}
+  .ttl{font-size:clamp(32px,9vw,40px);text-wrap:balance}
+  .sec{padding:26px 0 18px}
+  .artist{padding:14px 14px 4px}
+  .artist h3{font-size:24px}
+  .tblwrap{overflow:visible;border:0;border-radius:0}
+  table.stack thead{display:none}
+  table.stack tr{display:block;border:1px solid var(--line);border-radius:5px;background:#fff;margin-bottom:10px;padding:4px 0}
+  table.stack td{display:block;border-bottom:0;padding:8px 14px;font-size:14.5px}
+  table.stack td[data-label]:before{content:attr(data-label);display:block;font:700 9px/1.4 "Manrope",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--sub);margin-bottom:3px}
+  .note{min-width:0}
+  .cta{padding:20px 16px}
+  .ftr img{height:48px}
+}
+@media(max-width:400px){
+  .ttl{font-size:30px}
+  .kpi .v{font-size:36px}
+}
+</style>
+</head>
+<body>
+<header class="hdr">
+  <div class="wrap top">
+    <div>
+      <div class="wm">VOX NOVA</div>
+      <div class="wm-sub">Publishing Administration</div>
+    </div>
+    <div class="hdr-right">
+      <div class="hdr-r">Publishing snapshot<br><span class="badge">Private · Dec 2026</span></div>
+      <a class="btn-f" href="#consult">Book a call</a>
+      <img class="hdr-logo" src="../assets/voxnova_logo_white.png" alt="Vox Nova">
+    </div>
+  </div>
+</header>
+
+<div class="priv"><div class="wrap">A private link for Necie Love at EZMNY Records. Please keep it between your team — anyone with the link can open this page.</div></div>
+
+<nav class="jump" aria-label="On this page">
+  <div class="wrap">
+    <a href="#summary">Summary</a>
+    <a href="#artists">Developing artists</a>
+    <a href="#leon">Leon Thomas</a>
+    <a href="#consult">Book a call</a>
+  </div>
+</nav>
+
+<section class="intro">
+  <div class="wrap">
+    <p class="eyebrow">Prepared for Necie Love · Head of Marketing, EZMNY Records</p>
+    <h1 class="ttl">EZMNY Records — Publishing Snapshot</h1>
+    <p class="prepared">Prepared by Vox Nova Publishing · December 2026</p>
+    <p class="ip">Necie, this is a quick check of public registration data for EZMNY’s developing artists: Bizzy Crook, rjtheweirdo, Saige Michael, and Keith Turner. For each song we noted whether it is registered, what share is claimed on the public mechanical royalties database, and whether ASCAP has a match.</p>
+    <p class="ip">Leon Thomas is here only as context. MUTT is fully claimed. The rest of this page is a starting point you and Vox Nova can review together.</p>
+  </div>
+</section>
+
+<section class="sec" id="summary">
+  <div class="wrap">
+    <p class="eyebrow">At a glance</p>
+    <h2>What the public record shows</h2>
+    <div class="rule"></div>
+    <p class="sub">Sixteen songs across the four developing artists, read in December 2026. Spotify figures are the stream counts shown on the artist pages. They are context for which songs the audience already knows. They are separate from registration.</p>
+
+    <div class="kpis">
+      <div class="kpi">
+        <div class="l">Songs checked</div>
+        <div class="v">16</div>
+        <div class="d">Four songs each for Bizzy Crook, rjtheweirdo, Saige Michael, and Keith Turner</div>
+      </div>
+      <div class="kpi">
+        <div class="l">Songs under 100% claimed</div>
+        <div class="v">12</div>
+        <div class="d">Total share on the public mechanical record is under 100%. Four of these still need the recording confirmed.</div>
+      </div>
+      <div class="kpi">
+        <div class="l">Songs not found</div>
+        <div class="v">4</div>
+        <div class="d">Grain of Salt, Finding Myself, Yordanos, and War Without Me</div>
+      </div>
+    </div>
+
+    <div class="chart">
+      <div class="bar" role="img" aria-label="Of 16 songs, 8 are registered with a share under 100 percent, 4 show a share under 100 percent with the recording still unconfirmed, and 4 were not found.">
+        <i class="a"></i><i class="b"></i><i class="c"></i>
+      </div>
+      <div class="legend">
+        <span class="a"><i></i> 8 registered, under 100% claimed</span>
+        <span class="b"><i></i> 4 under 100%, recording not confirmed</span>
+        <span class="c"><i></i> 4 not found</span>
+      </div>
+    </div>
+
+    <div class="caveat">
+      <div class="l">How to read this</div>
+      <p>Open shares can mean co-publishers haven’t filed yet. This is a starting point for review, not proof of unpaid royalties.</p>
+      <p>A song marked “not found” may be in the middle of registration, filed under another title, or on file at a society this check did not cover. We read the public mechanical royalties database and ASCAP. “ASCAP: no” means no ASCAP match turned up for that title and performer. BMI and SESAC were outside this check.</p>
+      <p>The percentage is the total share claimed on that public mechanical record. It is the whole song’s claimed portion, and where the match is unconfirmed, it belongs to the candidate work. Vox Nova did not estimate dollars, and did not fill in any share, writer, or publisher that the public record left blank.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="artists">
+  <div class="wrap">
+    <p class="eyebrow">Section · Developing artists</p>
+    <h2>Song by song</h2>
+    <div class="rule"></div>
+    <p class="sub">“Share claimed” is the total on the public mechanical royalties database. “Match unconfirmed” means we found a candidate work and could not tie it to the recording with confidence. Bizzy Crook’s New to Love, Could Be Worse, and Small Circles are marked that way.</p>
+
+    <article class="artist" style="margin-top:22px">
+      <h3>Bizzy Crook</h3>
+      <p class="who">Developing · 4 songs</p>
+      <p class="blurb">What Do You Like is registered, with 49.99% claimed. New to Love, Could Be Worse, and Small Circles each have a candidate work under 100%, and those three matches are unconfirmed. Where Bizzy Crook appears, it is as a recording artist or on the ASCAP performer line. He is not listed as a writer on these mechanical records.</p>
+      <div class="tblwrap">
+        <table class="stack">
+          <thead>
+            <tr>
+              <th>Song</th>
+              <th>Registered</th>
+              <th>Share claimed</th>
+              <th>ASCAP</th>
+              <th>Note</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Song"><div class="song">New to Love</div><div class="sm">Billed to EZMNY, with rjtheweirdo, Leon Thomas, and Bizzy Crook · 1,117,581 Spotify streams shown</div></td>
+              <td data-label="Registered"><span class="pill amber">Match unconfirmed</span></td>
+              <td data-label="Share claimed"><div class="share open">46.67%</div><div class="sm">Candidate work</div></td>
+              <td data-label="ASCAP"><span class="pill grey">No</span></td>
+              <td data-label="Note" class="note">Match unconfirmed. The closest public work lists Leon Thomas and Lazaro Andres Camejo among the writers, and it does not name Bizzy Crook. No recordings are linked. No publisher is listed for Rodney Bellinger, Lazaro Andres Camejo, or Robert DeBose. ASCAP returned no match for this title with Bizzy Crook or Leon Thomas.</td>
+            </tr>
+            <tr>
+              <td data-label="Song"><div class="song">Could Be Worse (feat. Leon Thomas)</div><div class="sm">1,544,481 Spotify streams shown</div></td>
+              <td data-label="Registered"><span class="pill amber">Match unconfirmed</span></td>
+              <td data-label="Share claimed"><div class="share open">23.43%</div><div class="sm">Candidate work</div></td>
+              <td data-label="ASCAP"><span class="pill green">Yes</span></td>
+              <td data-label="Note" class="note">Match unconfirmed. The candidate lists Leon Thomas, Robert Rylan Gueringer, and Lazaro Andres Camejo, which lines up with an ASCAP record that names Bizzy Crook as a performer. No recordings are linked on the mechanical record, and Bizzy Crook is not named there as a writer. The 23.43% is tied to publishers on the Roger Troutman interpolation. No publisher is listed for Leon Thomas, Robert Rylan Gueringer, or Lazaro Andres Camejo.</td>
+            </tr>
+            <tr>
+              <td data-label="Song"><div class="song">What Do You Like (feat. Ty Dolla $ign)</div><div class="sm">444,328 Spotify streams shown</div></td>
+              <td data-label="Registered"><span class="pill green">Yes</span></td>
+              <td data-label="Share claimed"><div class="share open">49.99%</div></td>
+              <td data-label="ASCAP"><span class="pill green">Yes</span></td>
+              <td data-label="Note" class="note">Registered, with Bizzy Crook and Ty Dolla $ign as the recording artists. The claimed share is under 100%. Bizzy Crook is not listed as a writer on the mechanical record or at ASCAP.</td>
+            </tr>
+            <tr>
+              <td data-label="Song"><div class="song">Small Circles (feat. Leon Thomas)</div><div class="sm">304,068 Spotify streams shown</div></td>
+              <td data-label="Registered"><span class="pill amber">Match unconfirmed</span></td>
+              <td data-label="Share claimed"><div class="share open">39.58%</div><div class="sm">Candidate work</div></td>
+              <td data-label="ASCAP"><span class="pill green">Yes</span></td>
+              <td data-label="Note" class="note">Match unconfirmed. Several works share this title. The closest lists writers that match an ASCAP record naming Bizzy Crook and Leon Thomas as performers, and no recordings are linked on the mechanical record. No publisher is listed for Leon Thomas, Lazaro Camejo, Axel Morgan, Hrayr Azaryan, or Evan Kobe Atlas-Hood.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="artist">
+      <h3>rjtheweirdo</h3>
+      <p class="who">Developing · 4 songs</p>
+      <p class="blurb">Three songs are registered and each is under 100% claimed, with no publisher listed for Sonic Major. Grain of Salt was not found yet. ASCAP has Tricks Are For Kids and does not have the other three.</p>
+      <div class="tblwrap">
+        <table class="stack">
+          <thead>
+            <tr>
+              <th>Song</th>
+              <th>Registered</th>
+              <th>Share claimed</th>
+              <th>ASCAP</th>
+              <th>Note</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Song"><div class="song">Tricks Are For Kids</div><div class="sm">1,525,308 Spotify streams shown</div></td>
+              <td data-label="Registered"><span class="pill green">Yes</span></td>
+              <td data-label="Share claimed"><div class="share open">75%</div></td>
+              <td data-label="ASCAP"><span class="pill green">Yes</span></td>
+              <td data-label="Note" class="note">Found, with rjtheweirdo as the recording artist. Kobalt administers 75% for RJTHEWEIRDOMUSIC (Rodney Bellinger). No publisher is listed for Sonic Major.</td>
+            </tr>
+            <tr>
+              <td data-label="Song"><div class="song">At Least She's Beautiful</div><div class="sm">1,236,624 Spotify streams shown</div></td>
+              <td data-label="Registered"><span class="pill green">Yes</span></td>
+              <td data-label="Share claimed"><div class="share open">50%</div></td>
+              <td data-label="ASCAP"><span class="pill grey">No</span></td>
+              <td data-label="Note" class="note">Found. The public title is filed as “At Least Shes Beautiful.” Kobalt administers 50% for RJTHEWEIRDOMUSIC (Rodney Bellinger). No publisher is listed for Sonic Major. ASCAP returned no match for this title and performer.</td>
+            </tr>
+            <tr>
+              <td data-label="Song"><div class="song">Grain of Salt</div><div class="sm">Billed to EZMNY, with G-Eazy, Ty Dolla $ign, rjtheweirdo, and Bizzy Crook · 732,655 Spotify streams shown</div></td>
+              <td data-label="Registered"><span class="pill red">No</span></td>
+              <td data-label="Share claimed"><div class="share none">—</div><div class="sm">Not found</div></td>
+              <td data-label="ASCAP"><span class="pill grey">No</span></td>
+              <td data-label="Note" class="note">Not found yet. No result for this exact title with rjtheweirdo, or with the writers Bellinger, Sonic Major, or Camejo. ASCAP returned no match.</td>
+            </tr>
+            <tr>
+              <td data-label="Song"><div class="song">Catchabody</div><div class="sm">509,392 Spotify streams shown</div></td>
+              <td data-label="Registered"><span class="pill green">Yes</span></td>
+              <td data-label="Share claimed"><div class="share open">50%</div></td>
+              <td data-label="ASCAP"><span class="pill grey">No</span></td>
+              <td data-label="Note" class="note">Found, with recordings by rjtheweirdo on EZMNY Records. Kobalt administers 50% for RJTHEWEIRDOMUSIC (Rodney Bellinger). No publisher is listed for Sonic Major. ASCAP returned no match.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="artist">
+      <h3>Saige Michael</h3>
+      <p class="who">Developing · 4 songs</p>
+      <p class="blurb">The EZMNY label bio spells this name Saige Michel. Spotify and Deezer spell it Saige Michael, and that is the spelling this check used. All four songs show a claimed share under 100%, and no publisher is listed for Saige Michael on any of them. F.E.D.D. is the one ASCAP has on file.</p>
+      <div class="tblwrap">
+        <table class="stack">
+          <thead>
+            <tr>
+              <th>Song</th>
+              <th>Registered</th>
+              <th>Share claimed</th>
+              <th>ASCAP</th>
+              <th>Note</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Song"><div class="song">F.E.D.D.</div><div class="sm">6,295,006 Spotify streams shown</div></td>
+              <td data-label="Registered"><span class="pill green">Yes</span></td>
+              <td data-label="Share claimed"><div class="share open">40%</div></td>
+              <td data-label="ASCAP"><span class="pill green">Yes</span></td>
+              <td data-label="Note" class="note">Found. Empire Strikes First administers 40% for Paq Paq Songs (Woodrow Chris III Williams). No publisher is listed for Saige Michael or Zaccheus Johnson. Two remix titles, F.E.D.D. Remix and F.E.D.D. Paul Wall Remix, are also listed at 40%, with no recordings linked.</td>
+            </tr>
+            <tr>
+              <td data-label="Song"><div class="song">Going On</div><div class="sm">364,297 Spotify streams shown</div></td>
+              <td data-label="Registered"><span class="pill green">Yes</span></td>
+              <td data-label="Share claimed"><div class="share open">50%</div></td>
+              <td data-label="ASCAP"><span class="pill grey">No</span></td>
+              <td data-label="Note" class="note">Found, with recordings by Saige Michael. Say Breezy Music Publishing (Brian Jackson) claims 50%. No publisher is listed for Saige Michael. ASCAP returned no match.</td>
+            </tr>
+            <tr>
+              <td data-label="Song"><div class="song">Presidential</div><div class="sm">233,150 Spotify streams shown</div></td>
+              <td data-label="Registered"><span class="pill green">Yes</span></td>
+              <td data-label="Share claimed"><div class="share open">50%</div></td>
+              <td data-label="ASCAP"><span class="pill grey">No</span></td>
+              <td data-label="Note" class="note">The work is on file, with Saige Michael listed as a writer. A search listed recordings, and the detail page showed none matched at the time of this check. Say Breezy Music Publishing (Brian Jackson) claims 50%. No publisher is listed for Saige Michael. ASCAP returned no match.</td>
+            </tr>
+            <tr>
+              <td data-label="Song"><div class="song">DIME</div><div class="sm">81,870 Spotify streams shown</div></td>
+              <td data-label="Registered"><span class="pill blue">Writer listed</span></td>
+              <td data-label="Share claimed"><div class="share open">65%</div><div class="sm">No recordings linked</div></td>
+              <td data-label="ASCAP"><span class="pill grey">No</span></td>
+              <td data-label="Note" class="note">Saige Michael is named as a writer on a DIME work, and the publisher line is the same Empire / Paq Paq circle as F.E.D.D. No recordings are linked, so the recording match is still open. No publisher is listed for Saige Michael. ASCAP returned no match.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="artist">
+      <h3>Keith Turner</h3>
+      <p class="who">Developing · 4 songs</p>
+      <p class="blurb">ALL THAT A$$ is registered with Keith Turner named as a writer, and only 9% is claimed. Finding Myself, Yordanos, and War Without Me were not found for him. ASCAP has no match on any of the four.</p>
+      <div class="tblwrap">
+        <table class="stack">
+          <thead>
+            <tr>
+              <th>Song</th>
+              <th>Registered</th>
+              <th>Share claimed</th>
+              <th>ASCAP</th>
+              <th>Note</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Song"><div class="song">Finding Myself (feat. Bizzy Crook, Nvrhme., Karri)</div><div class="sm">88,009 Spotify streams shown</div></td>
+              <td data-label="Registered"><span class="pill red">No</span></td>
+              <td data-label="Share claimed"><div class="share none">—</div><div class="sm">Not found</div></td>
+              <td data-label="ASCAP"><span class="pill grey">No</span></td>
+              <td data-label="Note" class="note">Not found yet. No exact-title result with writer Turner or Keith Turner. ASCAP returned no match.</td>
+            </tr>
+            <tr>
+              <td data-label="Song"><div class="song">ALL THAT A$$ (feat. Ty Dolla $ign, Coi Leray, KDDO, Jeremih)</div><div class="sm">867,631 Spotify streams shown</div></td>
+              <td data-label="Registered"><span class="pill green">Yes</span></td>
+              <td data-label="Share claimed"><div class="share open">9%</div></td>
+              <td data-label="ASCAP"><span class="pill grey">No</span></td>
+              <td data-label="Note" class="note">Keith Turner is listed as a writer. Only 9% of the song is claimed, and no publisher is listed for him. No recordings are linked. ASCAP returned no match for this title with Keith Turner or Ty Dolla $ign.</td>
+            </tr>
+            <tr>
+              <td data-label="Song"><div class="song">Yordanos (feat. Simi, Muntu)</div><div class="sm">156,600 Spotify streams shown</div></td>
+              <td data-label="Registered"><span class="pill red">No</span></td>
+              <td data-label="Share claimed"><div class="share none">—</div><div class="sm">Not his work</div></td>
+              <td data-label="ASCAP"><span class="pill grey">No</span></td>
+              <td data-label="Note" class="note">Not found for Keith Turner. The only exact-title work on the public mechanical record is by other writers, so it is not treated as his song. ASCAP returned no match.</td>
+            </tr>
+            <tr>
+              <td data-label="Song"><div class="song">War Without Me (feat. rjtheweirdo)</div><div class="sm">24,615 Spotify streams shown</div></td>
+              <td data-label="Registered"><span class="pill red">No</span></td>
+              <td data-label="Share claimed"><div class="share none">—</div><div class="sm">Not found</div></td>
+              <td data-label="ASCAP"><span class="pill grey">No</span></td>
+              <td data-label="Note" class="note">Not found yet. No exact-title result. ASCAP returned no match.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="sec" id="leon">
+  <div class="wrap">
+    <p class="eyebrow">Context · Established roster</p>
+    <h2>Leon Thomas</h2>
+    <div class="rule"></div>
+    <article class="artist context">
+      <h3>MUTT</h3>
+      <p class="who">Fully claimed · included as a reference</p>
+      <p class="blurb">MUTT is Leon Thomas’s established EZMNY single (528,201,927 Spotify streams shown). It is registered and fully claimed at 100% on the public mechanical royalties database, and ASCAP has the record. This is what a completed registration looks like. This check includes MUTT only, so the rest of his catalog sits outside this snapshot.</p>
+      <div class="tblwrap">
+        <table class="stack">
+          <thead>
+            <tr>
+              <th>Song</th>
+              <th>Registered</th>
+              <th>Share claimed</th>
+              <th>ASCAP</th>
+              <th>Note</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Song"><div class="song">MUTT</div><div class="sm">Leon Thomas · 528,201,927 Spotify streams shown</div></td>
+              <td data-label="Registered"><span class="pill green">Yes</span></td>
+              <td data-label="Share claimed"><div class="share full">100%</div></td>
+              <td data-label="ASCAP"><span class="pill green">Yes</span></td>
+              <td data-label="Note" class="note">Fully claimed on the public mechanical royalties database, with recordings matched to the work. ASCAP has MUTT on file. Included so the developing-artist notes above have a finished registration beside them.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="sec" id="consult">
+  <div class="wrap">
+    <div class="cta">
+      <p class="eyebrow" style="color:#fff">Next step</p>
+      <h2>Look through it together</h2>
+      <div class="rule"></div>
+      <p>Vox Nova handles publishing administration for artists and the teams around them: getting songs registered, and keeping mechanical and performance royalties on file in the right names. If a referral partnership fits EZMNY better than a direct engagement, that can be the conversation too.</p>
+      <p>Book a free 30-minute consultation. Bring whichever songs you want to start with.</p>
+      <p class="when">Tuesday–Thursday · 10am–5pm ET</p>
+      <a class="btn" href="https://form.jotform.com/263276967758075" target="_blank" rel="noopener noreferrer">Book a free consultation</a>
+    </div>
+  </div>
+</section>
+
+<footer class="ftr">
+  <div class="wrap fgrid">
+    <div>
+      <div class="l">Questions?</div>
+      <div class="big">Vox Nova Publishing</div>
+    </div>
+    <div>Vox Nova Publishing<br><a href="mailto:admin@vxnpublishing.com">admin@vxnpublishing.com</a></div>
+    <div><img src="../assets/vn_mark.jpg" alt="Vox Nova"></div>
+  </div>
+</footer>
+</body>
+</html>
